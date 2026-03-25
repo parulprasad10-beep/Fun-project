@@ -1,7 +1,7 @@
 import random
 
 def play_game():
-    print("\n🎯 Welcome to the Number Guessing Game!")
+    print("\n Welcome to the Number Guessing Game!")
     # Difficulty selection
     print("\nSelect Difficulty Level:")
     print("1. Easy (1–50)")
@@ -29,19 +29,19 @@ def play_game():
             attempts += 1
 
             if guess < number:
-                print("📉 Too low!")
+                print(" Too low!")
             elif guess > number:
-                print("📈 Too high!")
+                print(" Too high!")
             else:
                 print(f"🎉 Correct! You guessed it in {attempts} attempts.")
                 break
         except ValueError:
-            print("⚠️ Please enter a valid number.")
+            print(" Please enter a valid number.")
 
 # Main loop
 while True:
     play_game()
     again = input("\nDo you want to play again? (yes/no): ").lower()
     if again != 'yes':
-        print("👋 Thanks for playing!")
+        print(" Thanks for playing!")
         break
